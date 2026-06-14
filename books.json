@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Clean Code",
+    "author": "Robert Martin",
+    "id": 1,
+    "isAvailable": true
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andy Hunt",
+    "id": 2,
+    "isAvailable": true
+  },
+  {
+    "title": "Effective Java",
+    "author": "Joshua Bloch",
+    "id": 3,
+    "isAvailable": true
+  },
+  {
+    "title": "great",
+    "author": "abd",
+    "id": 1111,
+    "isAvailable": false
+  }
+]

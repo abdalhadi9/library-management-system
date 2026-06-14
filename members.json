@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Ahmad",
+    "memberId": 101,
+    "booksBorrowed": [],
+    "borrowRecords": [],
+    "type": "Student",
+    "borrowedIds": []
+  },
+  {
+    "name": "Sara",
+    "memberId": 102,
+    "booksBorrowed": [
+      {
+        "title": "great",
+        "author": "abd",
+        "id": 1111,
+        "isAvailable": false
+      }
+    ],
+    "borrowRecords": [
+      {
+        "bookId": 1111,
+        "date": "2026-06-14"
+      }
+    ],
+    "type": "Premium",
+    "borrowedIds": [
+      1111
+    ]
+  },
+  {
+    "name": "Khalid",
+    "memberId": 103,
+    "booksBorrowed": [],
+    "borrowRecords": [],
+    "type": "Regular",
+    "borrowedIds": []
+  }
+]
